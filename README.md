@@ -3,18 +3,18 @@
 A simple, colorful CLI recon & networking toolkit with 20 built-in features — IP lookups, DNS tools, whois, phishing checks, port scanning, SSL inspection, and more. Works as an interactive menu or as standalone CLI commands.
 
 ```
-  ┌────────────────────────────────────────────────┐
-  │      ███████╗███╗   ██╗██╗███████╗███████╗     │
-  │      ██╔════╝████╗  ██║██║██╔════╝██╔════╝     │
-  │      ███████╗██╔██╗ ██║██║█████╗  █████╗       │
-  │      ╚════██║██║╚██╗██║██║██╔══╝  ██╔══╝       │
-  │      ███████║██║ ╚████║██║██║     ██║          │
-  │      ╚══════╝╚═╝  ╚═══╝╚═╝╚═╝     ╚═╝          │
-  ├────────────────────────────────────────────────┤
-  │       CLI Recon & Networking Toolkit  •  20 Features       │
-  │                        Author: AldX                        │
-  └────────────────────────────────────────────────┘
+   _____ _   _ ___ ______ ______
+  / ____| \ | |_ _|  ____|  ____|
+ | (___ |  \| || || |__  | |__
+  \___ \| . ` || ||  __| |  __|
+  ____) | |\  || || |    | |
+ |_____/|_| \_|___|_|    |_|
+
+  NETWORK
 ```
+
+**CLI Recon & Networking Toolkit • 20 Features**
+**Author: AldX**
 
 ## Features
 
@@ -44,7 +44,7 @@ A simple, colorful CLI recon & networking toolkit with 20 built-in features — 
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/sniff-network.git
+git clone https://github.com/AldricAS/sniff-network.git
 cd sniff-network
 pip install -r requirements.txt
 ```
